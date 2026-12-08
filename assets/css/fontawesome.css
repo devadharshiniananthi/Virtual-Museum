@@ -1,0 +1,19 @@
+/* ===== FontAwesome Fallback (Emoji Icons) ===== */
+
+.fa {
+  font-style: normal;
+  margin-right: 6px;
+}
+
+/* Icons */
+.fa-user::before { content: "👤"; }
+.fa-search::before { content: "🔍"; }
+.fa-home::before { content: "🏠"; }
+.fa-palette::before { content: "🎨"; }
+.fa-landmark::before { content: "🏛"; }
+.fa-monument::before { content: "🗿"; }
+.fa-vr-cardboard::before { content: "🥽"; }
+.fa-envelope::before { content: "✉️"; }
+.fa-edit::before { content: "✏️"; }
+.fa-trash::before { content: "🗑️"; }
+.fa-sign-out-alt::before { content: "🚪"; }

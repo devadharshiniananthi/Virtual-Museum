@@ -1,0 +1,83 @@
+/* ===== Bootstrap Minimal Fallback ===== */
+
+/* Reset */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Layout */
+.container {
+  width: 90%;
+  margin: auto;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.col {
+  flex: 1;
+  padding: 10px;
+}
+
+/* Spacing */
+.mt-5 { margin-top: 50px; }
+.m-2 { margin: 10px; }
+.p-3 { padding: 15px; }
+
+/* Text */
+.text-center { text-align: center; }
+.text-warning { color: gold; }
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 10px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn-warning {
+  background: gold;
+  color: black;
+  border: none;
+}
+
+.btn-warning:hover {
+  background: orange;
+}
+
+/* Card */
+.card {
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 15px;
+  margin: 10px;
+  background: #fff;
+  text-align: center;
+}
+
+/* Images */
+img {
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
